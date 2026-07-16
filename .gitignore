@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Authentication files - NEVER COMMIT THESE
+facebook-auth.json
+*.json.backup
+
+# Session data
+data/
+.playwright/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+
+.playwright-cli
+
+settings.local.json
+gcp-oauth.keys.json

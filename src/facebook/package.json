@@ -1,0 +1,13 @@
+{
+  "name": "antakarana-facebook-agent",
+  "version": "1.0.0",
+  "description": "Facebook group posting automation using Playwright CLI",
+  "type": "module",
+  "scripts": {
+    "auth": "node src/authenticate.js",
+    "post": "node src/facebook-poster.js"
+  },
+  "dependencies": {
+    "@playwright/cli": "latest"
+  }
+}
